@@ -1,5 +1,138 @@
+# Local ignores
 node_modules/
 package-lock.json
 .vscode/
 .DS_STORE
 .env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Diagnostic reports
+report.*.json
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# jscoverage/JSCover
+lib-cov
+
+# Coverage
+coverage
+*.lcov
+
+# nyc output
+.nyc_output
+
+# Grunt
+.grunt
+
+# Bower 
+bower_components
+
+# node-waf
+.lock-wscript
+
+# Compiled addons
+build/Release
+
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Snowpack
+web_modules/
+
+# TypeScript
+*.tsbuildinfo
+
+# npm cache
+.npm
+
+# eslint
+.eslintcache
+
+# stylelint
+.stylelintcache
+
+# Node REPL
+.node_repl_history
+
+# npm pack output
+*.tgz
+
+# Yarn Integrity
+.yarn-integrity
+
+# dotenv
+.env
+.env.*
+!.env.example
+
+# parcel
+.cache
+.parcel-cache
+
+# Next.js
+.next
+out
+
+# Nuxt.js
+.nuxt
+dist
+
+# Gatsby
+.cache/
+
+# Vuepress
+.vuepress/dist
+.temp
+
+# Sveltekit
+.svelte-kit/
+
+# Vitepress
+**/.vitepress/dist
+**/.vitepress/cache
+
+# Docusaurus
+.docusaurus
+
+# Serverless
+.serverless/
+
+# FuseBox
+.fusebox/
+
+# DynamoDB
+.dynamodb/
+
+# Firebase
+.firebase/
+
+# TernJS
+.tern-port
+
+# VSCode test
+.vscode-test
+
+# Yarn v3
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Vite logs
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
